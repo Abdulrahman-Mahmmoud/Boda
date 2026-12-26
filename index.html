@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موادنا</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#14213d;--soft:#5d6880;--main:#2747c7;--head:#1b2f7a;--on:#fff;--mark:#ffc94a;--line:#dfe4f0;--tint:#e9edfc;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1527;--card:#19213a;--ink:#edf0fa;--soft:#a3adc8;--main:#93a8ff;--head:#1d2a5c;--on:#0f1a45;--mark:#e0aa2c;--line:#2c375a;--tint:#25305a;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Alexandria,Tahoma,sans-serif;line-height:1.7}
+header{background:var(--head);color:#fff;padding:28px 16px 56px;border-bottom:5px solid var(--mark)}
+header div,main{max-width:760px;margin:auto}
+header b{display:block;font-size:2.1rem;font-weight:800}
+header span{opacity:.85}
+main{padding:0 16px 48px;margin-top:-32px;position:relative}
+h1{font-size:1.5rem;font-weight:800;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:16px}
+h2{font-size:1.1rem;margin:28px 0 10px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.row{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;font-weight:600;overflow-wrap:anywhere}
+a.row:hover{border-color:var(--main)}
+.ic{flex:none;width:48px;height:48px;border-radius:12px;background:var(--tint);color:var(--main);display:grid;place-items:center;font-size:1.3rem;font-weight:800}
+.row small{display:block;color:var(--soft);font-weight:400}
+.go{display:block;text-align:center;background:var(--main);color:var(--on);border-radius:14px;padding:16px;font-size:1.3rem;font-weight:800}
+.off{opacity:.6}
+.prog{border-inline-start:6px solid var(--mark);white-space:pre-line;font-weight:400}
+.back{display:inline-block;background:var(--card);color:var(--main);font-weight:600;border-radius:99px;padding:6px 16px;margin-bottom:10px}
+.note{color:var(--soft);margin-bottom:12px}
+@media(min-width:600px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .row{margin:0}}
+.years{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 12px;margin-bottom:12px;font-size:1.2rem;font-weight:800;overflow-wrap:anywhere}
+.box small{color:var(--soft);font-size:.95rem;font-weight:400}
+a.box:hover{border-color:var(--main)}
+</style>
+<style>
+/* نيون */
+:root{--bg:#070914;--card:#10142acc;--ink:#eef2ff;--soft:#a5afd0;--main:#22e6ff;--head:transparent;--on:#04121a;--mark:#ff3ea5;--line:#2a3560;--tint:#22e6ff1c;color-scheme:dark}
+body{background:radial-gradient(circle at 90% 0,#7b2cff55,transparent 45%),radial-gradient(circle at 0 55%,#00d4ff30,transparent 45%),radial-gradient(circle at 80% 100%,#ff2e9a33,transparent 45%),var(--bg);min-height:100vh}
+header{text-align:center;border:0}
+header b{text-shadow:0 0 8px var(--main),0 0 24px var(--main)}
+.box,.row,h1{box-shadow:0 0 14px #22e6ff22,inset 0 0 18px #7b2cff18}
+a.box,a.row,.back{transition:.2s}
+a.box:hover,a.row:hover,a.box:active,a.row:active{border-color:var(--main);box-shadow:0 0 22px #22e6ff77;transform:translateY(-2px)}
+.ic{box-shadow:0 0 14px #22e6ff55;text-shadow:0 0 8px var(--main)}
+.box .ic{width:64px;height:64px;font-size:1.8rem}
+a.go{background:linear-gradient(90deg,var(--main),#9d7bff);box-shadow:0 0 26px #22e6ff88}
+.back{position:sticky;top:10px;z-index:5;background:#10142a;border:1px solid var(--mark);color:#fff;box-shadow:0 0 14px #ff3ea577}
+.hi{animation:float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.hi{animation:none}}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}
+.tabs a{text-align:center;padding:12px;border-radius:12px;border:1px solid var(--line);background:#10142a;font-weight:800}
+.tabs a.on{background:var(--main);color:var(--on);box-shadow:0 0 18px #22e6ff88}
+</style>
+<style>.glow{animation:glow 3s linear infinite}@keyframes glow{0%,100%{filter:hue-rotate(0) brightness(1)}50%{filter:hue-rotate(130deg) brightness(1.5)}}@media(prefers-reduced-motion:reduce){.glow{animation:none}}</style>
+<style>.subj{display:grid;grid-template-columns:1fr 1fr;gap:12px}.subj .box{margin:0;font-size:1rem;padding:18px 8px}</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#070914">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style>header b.hi{font-family:"Aref Ruqaa",serif;font-size:2.9rem;line-height:2;color:#5eead4;text-shadow:0 0 8px #2dd4bf,0 0 24px #2dd4bf}</style>
+</head>
+<body>
+<header><div><b class="hi">نورتنا يا صديقي</b><span>الملفات والأسئلة ومتابعة المنهج في مكان واحد</span></div></header>
+<main id="app">جاري التحميل…</main>
+<footer class="glow" style="position:fixed;bottom:12px;left:12px;z-index:10;pointer-events:none;padding:4px 14px;border-radius:99px;background:#10142a;border:1px solid var(--main);color:var(--main);font-weight:800;letter-spacing:2px;box-shadow:0 0 14px #22e6ff88" dir="ltr">7A</footer>
+<script>
+// ===== حط هنا لينك كل شيت (Anyone with the link - Viewer) =====
+const SHEETS = {
+  "1:1": "https://docs.google.com/spreadsheets/d/1YZbzbpBFUogq2B_GAkhHU6N8rTqumpQAYjPe2o6G0Mg/edit?usp=drivesdk", // الفرقة الأولى - التيرم الأول
+  "1:2": "https://docs.google.com/spreadsheets/d/1Z67d44pElVWjZ4srcYAfkf5bnjInrLn0faKTV6Cb5VM/edit?usp=drivesdk", // الفرقة الأولى - التيرم التاني
+  "2:1": "https://docs.google.com/spreadsheets/d/1468CB4_0mNNSnK0H2pbVpnm_cl3uY_yg7qnwWv-cDPY/edit?usp=drivesdk", // الفرقة التانية - التيرم الأول
+  "2:2": "https://docs.google.com/spreadsheets/d/1wp1josWSJe_X-3l-BwsU4WLi8qdnAOX9-hdKo6sfx7o/edit?usp=drivesdk"  // الفرقة التانية - التيرم التاني
+};
+// ==============================================
+
+// بيانات تجريبية (بتظهر طول ما اللينكات فاضية)
+// المواد: الاسم، خدنا لحد فين، لينك الأسئلة، الفرقة (1 أو 2)، التيرم (1 أو 2)
+let subjects = [
+  ["تمريض الأطفال","خدنا لحد المحاضرة التالتة","","2","1"],
+  ["مادة تجريبية ٢","","","2","2"],
+  ["مادة تجريبية ٣","خدنا لحد الفصل الأول","","1","1"],
+  ["مادة تجريبية ٤","","","1","2"]
+];
+// الملفات: المادة، اسم الملف، اللينك، الفرقة
+let files = [
+  ["تمريض الأطفال","المحاضرة الأولى","","2"],
+  ["تمريض الأطفال","المحاضرة التانية","","2"]
+];
+let demo = true;
+const app = document.getElementById("app");
+const esc = s => String(s||"").replace(/[&<>"']/g, c => "&#"+c.charCodeAt(0)+";");
+const safe = u => /^https?:\/\//i.test((u||"").trim()) ? u.trim() : "";
+
+function parseCSV(t){
+  const rows=[[""]]; let q=false;
+  for(let i=0;i<t.length;i++){
+    const c=t[i], r=rows[rows.length-1];
+    if(q){ if(c=='"'){ if(t[i+1]=='"'){r[r.length-1]+='"';i++} else q=false } else r[r.length-1]+=c }
+    else if(c=='"') q=true;
+    else if(c==',') r.push("");
+    else if(c=='\n') rows.push([""]);
+    else if(c!='\r') r[r.length-1]+=c;
+  }
+  return rows.slice(1).map(r=>r.map(x=>x.trim())).filter(r=>r[0]);
+}
+
+const yearName = {"1":"الفرقة الأولى","2":"الفرقة التانية"};
+const yr = v => /^(2|٢)$|تاني|ثاني/.test(v||"") ? "2" : "1";
+
+let route=location.hash.slice(1);
+function show(){
+  let h=""; try{h=decodeURIComponent(route)}catch(e){}
+  const i=h.indexOf("/"), [y,t="1"]=(i<0?h:h.slice(0,i)).split(":"), name=i<0?"":h.slice(i+1);
+  const note=demo?'<p class="note">دي بيانات تجريبية.</p>':"";
+  const mine=subjects.filter(x=>yr(x[3])===y && yr(x[4])===t);
+  const s=mine.find(x=>x[0]===name);
+  if(!yearName[y]){
+    app.innerHTML="<h1>اختار فرقتك</h1>"+note+'<div class="years">'+["1","2"].map(n=>
+      `<a class="box" href="#${n}"><span class="ic">${n==="1"?"١":"٢"}</span>${yearName[n]}</a>`).join("")+"</div>";
+  } else if(!s){
+    app.innerHTML=`<a class="back" href="#">→ رجوع للفرق</a><nav class="tabs">${["1","2"].map(n=>`<a href="#${y}:${n}"${n===t?' class="on" aria-current="page"':""}>${n==="1"?"التيرم الأول":"التيرم التاني"}</a>`).join("")}</nav><h1>مواد ${yearName[y]}</h1>${note}`+'<div class="subj">'+(mine.map(x=>
+      `<a class="box" href="#${y}:${t}/${encodeURIComponent(x[0])}"><span class="ic">${esc(Array.from(x[0])[0])}</span>${esc(x[0])}<small>${esc(x[1])}</small></a>`).join("")||"<p>مفيش مواد لسه.</p>")+"</div>";
+  } else {
+    const quiz=safe(s[2]);
+    const list=files.filter(f=>f[0]===s[0] && yr(f[3])===y && (!f[4] || yr(f[4])===t)).map(f=>{
+      const u=safe(f[2]);
+      return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener"><span class="ic">📄</span><span>${esc(f[1])}<small>افتح الملف</small></span></a>`
+              :`<div class="row off"><span class="ic">📄</span><span>${esc(f[1])}<small>اللينك قريبًا</small></span></div>`;
+    }).join("");
+    app.innerHTML=`<a class="back" href="#${y}:${t}">→ رجوع للمواد</a><h1>${esc(s[0])}</h1>${note}`+
+      (quiz?`<a class="go" href="${esc(quiz)}" target="_blank" rel="noopener">ابدأ حل الأسئلة</a>`:`<div class="go off">الأسئلة قريبًا</div>`)+
+      `<h2>خدنا لحد فين</h2><div class="row prog">${esc(s[1]||"لسه متحددش")}</div>`+
+      `<h2>ملفات المادة</h2>${list||'<p class="note">مفيش ملفات لسه.</p>'}`;
+  }
+  scrollTo(0,0);
+}
+// التنقل بين الصفحات
+app.addEventListener("click",e=>{
+  const a=e.target.closest('a[href^="#"]'); if(!a) return;
+  e.preventDefault();
+  route=a.getAttribute("href").slice(1);
+  try{history.pushState(route,"","#"+route)}catch(err){}
+  show();
+});
+addEventListener("popstate",e=>{route=e.state!=null?e.state:location.hash.slice(1);show();});
+
+async function get(url){
+  const r=await fetch(url); if(!r.ok) throw 0;
+  return parseCSV(await r.text());
+}
+(async()=>{
+  const linked=Object.entries(SHEETS).filter(([k,u])=>u);
+  if(linked.length){
+    try{
+      const all=await Promise.all(linked.map(async([k,u])=>{
+        const [y,t]=k.split(":"), id=u.match(/\/d\/([\w-]+)/)[1];
+        const tab=n=>get(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(n)}`);
+        const [m,f]=await Promise.all([tab("المواد"),tab("الملفات")]);
+        return [m.map(r=>[r[0],r[1],r[2],y,t]), f.map(r=>[r[0],r[1],r[2],y,t])];
+      }));
+      subjects=all.flatMap(x=>x[0]); files=all.flatMap(x=>x[1]); demo=false;
+    }catch(e){ app.innerHTML="<p>البيانات متحملتش. اتأكد من النت ومن مشاركة الشيت، وحدّث الصفحة.</p>"; return; }
+  }
+  show();
+})();
+</script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body>
+</html>
